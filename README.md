@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PDF Quiz Extractor
 
 Upload a PDF of photographed pages from a Nepali CEE past-question book. The app uses Google Gemini to read every MCQ, shows them in a table for review, and gives you an Excel file in your quiz import template.
@@ -86,3 +87,17 @@ Then open **http://localhost:3001**.
 ## Adding another AI provider
 
 The AI call sits behind the `AIProvider` interface in `server/src/ai/provider.ts`. To add Anthropic, create `server/src/ai/anthropic.ts` that implements `extractQuestions(images, options)` and add a case for it in `server/src/ai/index.ts`.
+=======
+# React + Vite
+
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+Currently, two official plugins are available:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+>>>>>>> 90c11d4ee1f6e8da4758783196ee225b570ee177
