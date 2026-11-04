@@ -1,0 +1,14 @@
+{
+  "name": "prashna",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "install:all": "npm ci --include=dev --prefix server && npm ci --include=dev --prefix client",
+    "build": "npm run install:all && npm run build --prefix server && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server"
+  }
+}
